@@ -55,8 +55,8 @@ lib/
 
 ### 요구 사항
 
-- Flutter 3.29+
-- Dart 3.7+
+- Flutter SDK (검증 환경 3.44.6)
+- Dart 3.11 이상, 4.0 미만
 - Android: minSdk 24 (Android 7.0+)
 - iOS: 16.0+
 
@@ -67,7 +67,7 @@ lib/
 flutter pub get
 
 # Drift 코드 생성
-dart run build_runner build --delete-conflicting-outputs
+dart run build_runner build
 
 # 실행
 flutter run
